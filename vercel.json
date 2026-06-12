@@ -1,0 +1,9 @@
+{
+  "$schema": "https://vercel.com/schemas/project.json",
+  "buildCommand": "cd frontend && npm run build",
+  "outputDirectory": "frontend/dist",
+  "installCommand": "cd frontend && npm install",
+  "env": ["VITE_API_URL"],
+  "framework": "vite",
+  "nodeVersion": "18.x"
+}

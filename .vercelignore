@@ -1,0 +1,13 @@
+node_modules/
+venv/
+backend/
+app/
+.env
+.env.local
+__pycache__/
+*.db
+.DS_Store
+*.pyc
+.git
+README.md
+DEPLOYMENT.md

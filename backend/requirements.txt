@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+PyMuPDF
+pdfplumber
+python-docx
+spacy
+scikit-learn
+pandas
+python-dotenv

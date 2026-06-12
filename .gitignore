@@ -1,0 +1,14 @@
+node_modules/
+venv/
+.env
+.env.local
+.DS_Store
+*.pyc
+__pycache__/
+*.db
+.vite
+dist/
+.vercel/
+uploads/
+.idea/
+.vscode/
